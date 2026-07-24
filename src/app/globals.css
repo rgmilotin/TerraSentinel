@@ -1,0 +1,113 @@
+@import "leaflet/dist/leaflet.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b0f0d;
+  color: #f2efe9;
+}
+
+::selection {
+  background-color: rgba(201, 124, 74, 0.35);
+  color: #f2efe9;
+}
+
+/* Slim, earthy-toned scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f0d;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #26302b;
+  border-radius: 999px;
+  border: 2px solid #0b0f0d;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #3a463f;
+}
+
+@layer components {
+  .glass-card {
+    @apply relative rounded-2xl border border-border bg-surface/70 backdrop-blur-sm shadow-glass;
+  }
+
+  .glass-card-elevated {
+    @apply relative rounded-2xl border border-border bg-surface-elevated/80 backdrop-blur-sm shadow-glass;
+  }
+
+  .hover-lift {
+    @apply transition-all duration-300 ease-out hover:-translate-y-1 hover:border-copper/50 hover:shadow-glow-copper;
+  }
+
+  .section-heading {
+    @apply font-heading text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-text-primary;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-copper-light;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-copper px-6 py-3 text-sm font-semibold text-[#0B0F0D] transition-all duration-200 hover:bg-copper-light hover:shadow-glow-copper active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-border bg-surface-elevated px-6 py-3 text-sm font-semibold text-text-primary transition-all duration-200 hover:border-copper/60 hover:text-copper-light active:scale-[0.98];
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-border bg-surface-elevated px-3 py-1 text-xs font-medium text-text-secondary transition-colors duration-200;
+  }
+
+  .grain-bg {
+    background-image: var(--tw-gradient-grain, none);
+  }
+}
+
+.bg-grain {
+  background-image: radial-gradient(circle at 20% 20%, rgba(201, 124, 74, 0.1), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(63, 166, 107, 0.08), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(201, 124, 74, 0.06), transparent 50%);
+}
+
+/* Leaflet dark theme overrides */
+.leaflet-container {
+  background: #131a17 !important;
+  font-family: inherit;
+}
+.leaflet-popup-content-wrapper {
+  background: #1b231f;
+  color: #f2efe9;
+  border: 1px solid #26302b;
+  border-radius: 12px;
+}
+.leaflet-popup-tip {
+  background: #1b231f;
+}
+.leaflet-popup-close-button {
+  color: #a8ada6 !important;
+}
+.leaflet-control-attribution {
+  background: rgba(11, 15, 13, 0.7) !important;
+  color: #a8ada6 !important;
+}
+.leaflet-control-attribution a {
+  color: #c97c4a !important;
+}
+.leaflet-control-zoom a {
+  background-color: #1b231f !important;
+  color: #f2efe9 !important;
+  border-color: #26302b !important;
+}
+.leaflet-control-zoom a:hover {
+  background-color: #26302b !important;
+}

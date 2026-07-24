@@ -1,0 +1,42 @@
+{
+  "brand": {
+    "name": "TerraSentinel",
+    "tagline": "Making the hidden cost of mining visible — before the damage is done.",
+    "lineage": "Concept adapted from GeoSentinel, an early-warning platform for underground infrastructure built for HackTM 2026. TerraSentinel reframes the same multi-source-fusion, explainable-alerting philosophy around a different question: not just 'is this mine safe right now', but 'what is this mine really costing us — economically, environmentally, and socially — and what would it cost if it failed?'"
+  },
+  "problem": [
+    "Mining decisions in Serbia (and most resource economies) are made on the basis of visible numbers: tonnes produced, jobs created, export revenue. The costs that don't show up on a balance sheet — polluted rivers, displaced villages, elevated cancer risk, tailings dams sitting above towns — are real, documented, and largely disconnected from the investment conversation.",
+    "Environmental, seismic, and social-impact data for Serbian mines exists, but it is fragmented across company ESG PDFs, NGO investigations, academic papers, court rulings, and government portals that don't talk to each other. There is no single place where an investor, regulator, student, or resident can see a mine's full picture at a glance.",
+    "Serbia currently shows no evidence of participating in the EITI (Extractive Industries Transparency Initiative) — a transparency gap that stands out against the country's ambitions to become a strategic EU raw-materials partner."
+  ],
+  "solutionOverview": [
+    "TerraSentinel is a data platform that unifies real, sourced information about Serbia's major mining facilities — location, ownership, output, emissions, tailings risk, seismic context, and documented incidents — into one interactive dashboard.",
+    "A disaster-simulation panel lets users model 'what if' scenarios (a major earthquake, a tailings dam failure, a slope collapse, an extreme storm) at any facility, and instantly generates a structured impact report: estimated structural damage, environmental contamination reach, affected population, remediation cost, and a reasoned verdict on whether the site could ever be safely reused.",
+    "A new-site suitability explorer applies the same evidence-based lens forward: given Serbia's seismic, geological, and protected-area data, where could a new gold, copper, or lithium operation be sited with the lowest realistic footprint — and what trade-offs remain even in the 'best' location?",
+    "Every number on the platform is either sourced (with a citation) or explicitly labeled as a modeled estimate. Nothing is presented as more certain than it actually is."
+  ],
+  "whyItStandsOut": [
+    { "area": "Data integration", "conventional": "ESG PDFs, news, and court records live in separate silos", "terraSentinel": "Unified facility-level view combining production, emissions, tailings, seismic and legal/social history" },
+    { "area": "Risk communication", "conventional": "Generic hazard maps with no link to specific mine sites", "terraSentinel": "Facility-specific risk profiles built from real seismic zone, landslide susceptibility, and tailings-volume data" },
+    { "area": "Scenario planning", "conventional": "Disaster response is reactive, planned only after an incident", "terraSentinel": "Interactive simulator lets stakeholders pressure-test any facility against multiple hazard types before anything happens" },
+    { "area": "Investor framing", "conventional": "Investment pitches highlight production and revenue only", "terraSentinel": "Presents the full cost-benefit picture, including SDG alignment and disaster exposure, for a genuinely due-diligence-ready narrative" },
+    { "area": "Transparency", "conventional": "Reliant on operator self-reporting", "terraSentinel": "Flags where independent monitoring contradicts company figures (e.g. Bor SO2/arsenic readings), rather than hiding the discrepancy" }
+  ],
+  "architecture": {
+    "stages": [
+      "Curated open data (company ESG disclosures, Serbian & EU institutions, academic literature, NGO investigations, seismic catalogs) → structured facility & hazard datasets",
+      "Facility risk profiling → seismic hazard, landslide susceptibility, tailings volume, and population-exposure scoring per site",
+      "Disaster simulation engine → deterministic, transparent formulas combine event severity with a facility's risk profile to estimate damage, contamination reach, cost, and reusability",
+      "Site-suitability scoring → weighted criteria (fault distance, landslide risk, aquifer proximity, protected-area distance, existing infrastructure) produce a comparable score across candidate new-mine locations",
+      "Interactive dashboard → map, per-facility deep dives, live simulator, SDG mapping, and an investor-facing solution showcase"
+    ]
+  },
+  "roadmap": [
+    "Connect live seismic feeds (EMSC/USGS) for real-time event context alongside the historical simulator",
+    "Integrate RGZ GeoSrbija GIS layers for precise fault traces, aquifer boundaries, and protected-area polygons",
+    "Add company ESG PDF ingestion to auto-refresh emissions and production figures each reporting cycle",
+    "Build a role-based view for regulators, investors, and affected communities with tailored report exports",
+    "Pursue alignment with EITI-style reporting standards to help close Serbia's extractive-transparency gap"
+  ],
+  "disclaimer": "TerraSentinel is a decision-support and educational prototype built for a sustainable-development workshop. Simulated disaster scenarios use transparent, documented formulas for illustrative and planning purposes — they are not certified engineering, seismological, or financial predictions. All real-world data is sourced and cited; all modeled figures are clearly labeled. Any real operational or investment decision requires qualified professional and regulatory review."
+}

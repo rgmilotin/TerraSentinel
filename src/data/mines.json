@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "title": "Serbian Mining Facilities Dataset",
+    "note": "Compiled from public sources (company ESG disclosures, Serbian/EU institutions, NGOs, academic literature, news reporting) as of July 2026. Fields marked confidence:\"real\" are sourced from primary/credible secondary reporting; confidence:\"modeled\" are reasonable estimates flagged as such and should not be presented as official figures.",
+    "lastUpdated": "2026-07-24"
+  },
+  "facilities": [
+    {
+      "id": "bor",
+      "name": "RTB Bor / Serbia Zijin Bor Copper",
+      "shortName": "Bor Copper Complex",
+      "compounds": ["Copper", "Gold", "Silver"],
+      "operator": "Serbia Zijin Copper d.o.o. Bor (Zijin Mining Group, China — 63%; Republic of Serbia — 37%)",
+      "ownershipHistory": "State-owned RTB Bor (est. 1904) until Zijin Mining Group acquired 63% in Dec 2018.",
+      "location": { "lat": 44.0749, "lng": 22.0959, "region": "Bor District", "municipality": "Bor", "note": "Complex spans Bor town plus satellite pits at Veliki Krivelj, Novo Cerovo, Majdanpek, Oštrelj." },
+      "status": "active-expanding",
+      "type": "Open-pit + underground + smelter/refinery",
+      "operationalSince": 1903,
+      "production": {
+        "summary": "296,000 t copper + 9.1 t gold in 2025 (combined with Čukaru Peki)",
+        "targetCapacity": "450,000 t Cu/year combined with Čukaru Peki (expansion target)",
+        "confidence": "real"
+      },
+      "emissions": {
+        "so2": {
+          "value": "0.27 kg SO2 per tonne cathode copper (2024, company-reported, ~3% of 2018 level after desulfurization upgrade)",
+          "independentMonitoring": "Independent 2019-2022 monitoring found frequent exceedances: mean annual SO2 54.8 µg/m³ at Bor Town Park (limit 50 µg/m³); hourly limit exceeded 235 times in one year at Town Park; PM10 arsenic levels reported hundreds to a thousand times above allowed levels in some readings.",
+          "confidence": "real",
+          "trend": "improving-disputed"
+        },
+        "co2": { "value": "Not separately disclosed; flagged data gap", "confidence": "unavailable" }
+      },
+      "waterTailings": {
+        "description": "Acid mine drainage historically polluted Robule Lake, Bor River and Krivelj River, draining to the Timok River and Danube. Veliki Krivelj Tailings Storage Facility dams the Krivelj River valley — one of the largest industrial waste sites in Serbia.",
+        "dustImpactZoneM2": 16077805,
+        "worstCaseDamFailureM3": 30600000,
+        "confidence": "real"
+      },
+      "seismicRisk": { "zone": "Timok Magmatic Complex / Timok Fault system", "hazardLevel": "Moderate", "note": "Eastern Serbia; periodic felt earthquakes, not among Serbia's highest-hazard zones." },
+      "landslideSusceptibility": "Moderate (large waste-rock and tailings dumps on sloped terrain)",
+      "nearbyPopulationEstimate": 34000,
+      "healthImpact": "Serbian public health institute Batut found significantly elevated cancer-incidence/mortality risk across nearly all malignant tumor types for Bor residents vs national baseline, linked to long-term heavy metal (Pb, Cd, Ni, As) and particulate exposure.",
+      "historicalIncidents": [
+        { "date": "2019-2022", "type": "Chronic air pollution", "description": "Repeated SO2 and arsenic-laden PM10 exceedances recorded by independent monitoring during this period.", "source": "Springer / RFE-RL investigative reporting" }
+      ],
+      "sdgConcerns": [3, 6, 9, 11, 12, 13, 15, 16],
+      "sources": [
+        { "label": "Wikipedia — Serbia Zijin Bor Copper", "url": "https://en.wikipedia.org/wiki/Serbia_Zijin_Bor_Copper" },
+        { "label": "Zijin Mining ESG news", "url": "https://www.zijinmining.com/news/news-detail-122467.htm" },
+        { "label": "RFE/RL — pollution from Chinese copper mine", "url": "https://www.rferl.org/a/china-bor-serbia-zijin-mining-pollution-copper/33052214.html" },
+        { "label": "ResearchGate — Veliki Krivelj tailings risk assessment", "url": "https://www.researchgate.net/publication/324013615_Assessment_of_risks_associated_with_the_operation_of_the_tailings_storage_facility_Veliki_Krivelj_Bor_Serbia" },
+        { "label": "PMC — Health risk assessment, Bor", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7914753/" }
+      ]
+    },
+    {
+      "id": "cukaru-peki",
+      "name": "Čukaru Peki Copper-Gold Mine (Timok Project)",
+      "shortName": "Čukaru Peki",
+      "compounds": ["Copper", "Gold"],
+      "operator": "Serbia Zijin Mining (100% Zijin Mining Group, after buyout of Freeport-McMoRan's stake in Nov 2019)",
+      "ownershipHistory": "Discovered 2012 by Freeport-McMoRan / Reservoir Minerals JV; Zijin acquired full ownership by 2019.",
+      "location": { "lat": 44.06, "lng": 22.02, "region": "Bor District", "municipality": "Near Zaječar / Bor", "note": "Underground mine ~16km NW of Zaječar, ~6km from Bor. Precise shaft GPS not publicly available." },
+      "status": "active-ramping-up",
+      "type": "Deep underground (400m–2km+)",
+      "operationalSince": 2021,
+      "production": {
+        "summary": "Upper Zone: 1.28 Mt Cu (3% grade), 81t Au (1.91 g/t); targeting ~91,000t Cu + 2.5t Au/year at full production. Lower Zone: 14.3 Mt Cu (0.86% grade), 299t Au (0.18 g/t) — larger, lower-grade, undeveloped.",
+        "confidence": "real"
+      },
+      "emissions": { "so2": { "value": "Not separately disclosed apart from combined Zijin-Serbia reporting", "confidence": "unavailable" }, "co2": { "value": "Not disclosed", "confidence": "unavailable" } },
+      "waterTailings": {
+        "description": "Tailings and pyrite-concentrate storage facilities and drainage-water reservoir were, as of the latest academic assessment, still under development. A preliminary dam-failure risk study has been published proactively by researchers.",
+        "confidence": "real"
+      },
+      "seismicRisk": { "zone": "Timok Magmatic Complex / Timok Fault system", "hazardLevel": "Moderate", "note": "Same setting as Bor." },
+      "landslideSusceptibility": "Low-Moderate (underground mine, but surface tailings infrastructure still developing)",
+      "nearbyPopulationEstimate": 38000,
+      "historicalIncidents": [],
+      "sdgConcerns": [6, 9, 12, 13, 15],
+      "sources": [
+        { "label": "Mindat — Čukaru Peki deposit", "url": "https://www.mindat.org/loc-273963.html" },
+        { "label": "Mining-technology profile", "url": "https://www.mining-technology.com/news/zijin-cukaru-peki-mine-serbia/" },
+        { "label": "ResearchGate — Dam failure risk assessment", "url": "https://www.researchgate.net/publication/355202698_Preliminary_Risk_Assessment_of_Dam_Failure_at_the_Location_of_the_Cukaru_Peki_Deposit_Bor_Serbia" }
+      ]
+    },
+    {
+      "id": "kolubara",
+      "name": "Kolubara Lignite Basin (RB Kolubara)",
+      "shortName": "Kolubara Coal Basin",
+      "compounds": ["Lignite (brown coal)"],
+      "operator": "RB Kolubara, subsidiary of EPS (Elektroprivreda Srbije) — 100% state-owned",
+      "ownershipHistory": "State-owned since establishment; part of national utility EPS.",
+      "location": { "lat": 44.3853, "lng": 20.2557, "region": "Kolubara District", "municipality": "Lazarevac", "note": "Multiple open-pit fields: Tamnava-West, Field D, Field E, Field G. Affected villages include Vreoci and Junkovac." },
+      "status": "active-expanding",
+      "type": "Open-pit, multi-field basin",
+      "production": {
+        "summary": "~70-75% of Serbia's national lignite output; basin-wide >30 Mt/year; reserves ~2.2 billion tonnes; overburden-to-coal ratio ≈2.7 m³/tonne.",
+        "confidence": "real"
+      },
+      "emissions": {
+        "so2": { "value": "Feeds Nikola Tesla & Morava thermal plants supplying ~70% of Serbia's electricity; see national EPS SO2 figures under Kostolac entry (shared regulatory context).", "confidence": "real" },
+        "co2": { "value": "Not separately disclosed for Kolubara alone; flagged data gap", "confidence": "unavailable" }
+      },
+      "waterTailings": { "description": "Large-scale land degradation from open-pit mining and overburden dumping; EBRD-funded 'Environmental Improvement Project' addresses runoff/dust but critics say it functions mainly as a resettlement vehicle.", "confidence": "real" },
+      "seismicRisk": { "zone": "Šumadija / Central Serbia (near Mionica-Valjevo seismic zone)", "hazardLevel": "Moderate-Elevated", "note": "Region historically produced the 1998 M5.5 Mionica earthquake and lies in the same broad tectonic domain as the 2010 M5.5 Kraljevo earthquake, Serbia's strongest recorded modern event." },
+      "landslideSusceptibility": "Elevated — documented mining-induced landslides from overloaded overburden dumps.",
+      "nearbyPopulationEstimate": 58000,
+      "historicalIncidents": [
+        { "date": "2013-05", "type": "Overburden landslide", "description": "Collapse at Field B destroyed 7 houses and a road in Junkovac; Mining Inspection confirmed RB Kolubara had overloaded the dump field, directly causing the collapse.", "source": "Bankwatch" },
+        { "date": "2023-01", "type": "Landslide", "description": "Landslide at Field E trapped mining equipment; no casualties reported, production resumed shortly after.", "source": "Global Energy Monitor" },
+        { "date": "2011", "type": "Forced resettlement dispute", "description": "Authorities began exhuming the Vreoci village cemetery — sitting atop ~50 million tonnes of coal — without a finalized resettlement agreement for the ~1,180-household village.", "source": "EJAtlas" }
+      ],
+      "sdgConcerns": [1, 3, 6, 7, 10, 11, 13, 15, 16],
+      "sources": [
+        { "label": "Global Energy Monitor — RB Kolubara", "url": "https://www.gem.wiki/RB_Kolubara" },
+        { "label": "Bankwatch — Kolubara landslide", "url": "https://bankwatch.org/press_release/kolubara-mining-waste-causes-landslide-wrecks-homes-in-serbia" },
+        { "label": "EJAtlas — Vreoci resettlement", "url": "https://ejatlas.org/conflict/relocation-of-the-vreoci-village-kolubara-coal-basin" },
+        { "label": "Euracoal Serbia country profile", "url": "https://euracoal.eu/info/country-profiles/serbia-8/" }
+      ]
+    },
+    {
+      "id": "kostolac",
+      "name": "Kostolac Coal Basin & Thermal Complex",
+      "shortName": "Kostolac",
+      "compounds": ["Lignite (brown coal)"],
+      "operator": "EPS (state-owned); expansion EPC by China Machinery Engineering Corporation (CMEC), financed via $608M China Eximbank loan (2014)",
+      "ownershipHistory": "State-owned EPS asset since establishment; Chinese-financed B3 unit added via 2014 loan agreement.",
+      "location": { "lat": 44.7147, "lng": 21.17, "region": "Braničevo District", "municipality": "Kostolac / Požarevac", "note": "Drmno open-cast mine at 44.7133°N, 21.2183°E feeds TPP Kostolac A and B." },
+      "status": "active-expanding",
+      "type": "Open-pit (Drmno) + thermal power plant",
+      "production": { "summary": "Drmno mine capacity expanded from 8-9 Mt/year to 12 Mt/year; feeds Kostolac A (units A1/A2) and B (B1/B2 + new B3, 350MW).", "confidence": "real" },
+      "emissions": {
+        "so2": {
+          "value": "Kostolac B was the single largest SO2 polluter of any power plant in Europe in 2018: 79,113 tonnes — over 25,000t above the SO2 limit for ALL twelve EPS thermal plants combined. Serbia-wide EPS plants emitted 336,000t SO2 (2018) and 309,500t (2019), ~6x the National Emission Reduction Plan limit of 54,000t/year. By 2024, Serbia's total SO2 was 205,925t — still 4.6x the legal allowance.",
+          "confidence": "real",
+          "trend": "improving-but-severely-over-limit"
+        },
+        "co2": { "value": "Not separately disclosed per-plant; part of Serbia's broader coal-power CO2 footprint (national electricity ~70% coal-fired)", "confidence": "modeled" }
+      },
+      "waterTailings": { "description": "Danube-adjacent open-pit and ash-disposal operations; flue-gas desulfurization unit declared complete in 2017 but did not begin even test operation until October 2022.", "confidence": "real" },
+      "seismicRisk": { "zone": "Braničevo / Danube-Moesian platform margin", "hazardLevel": "Low-Moderate", "note": "Generally lower seismic hazard than western/central Serbia." },
+      "landslideSusceptibility": "Low-Moderate",
+      "nearbyPopulationEstimate": 45000,
+      "historicalIncidents": [
+        { "date": "2021", "type": "Regulatory/legal", "description": "Administrative Court ruled the Ministry violated the law approving the EIA for B3; no transboundary consultation with Romania was conducted despite legal obligation; no EIA at all was conducted for the mine capacity expansion from 9 to 12 Mt/year.", "source": "Just Finance International" }
+      ],
+      "sdgConcerns": [3, 6, 7, 11, 13, 15, 16, 17],
+      "sources": [
+        { "label": "Bankwatch — Kostolac B3", "url": "https://bankwatch.org/project/kostolac-lignite-power-plant-serbia" },
+        { "label": "EEB — Serbia coal plant emissions court case", "url": "https://eeb.org/en/serbias-public-electricity-company-faces-court-for-breaching-toxic-emission-limits/" },
+        { "label": "Balkan Green Energy News — 2024 breaches", "url": "https://balkangreenenergynews.com/western-balkan-coal-plants-cut-harmful-emissions-in-2024-but-breaches-remain-extreme/" },
+        { "label": "CINS — Kostolac Chinese loan reporting", "url": "https://www.cins.rs/en/kostolac-chinese-loan-serb-rule-breaking/" }
+      ]
+    },
+    {
+      "id": "jadar",
+      "name": "Jadar Lithium-Borate Project",
+      "shortName": "Jadar (Rio Tinto)",
+      "compounds": ["Lithium (jadarite)", "Boron"],
+      "operator": "Rio Tinto (Anglo-Australian)",
+      "ownershipHistory": "Jadarite discovered 2004; licenses granted 2017; revoked by government Jan 2022 after mass protests; Constitutional Court ruled the revocation unconstitutional in 2024 and licenses were reinstated; project suspended into 'care and maintenance' by Rio Tinto in Nov 2025.",
+      "location": { "lat": 44.517, "lng": 19.333, "region": "Mačva District", "municipality": "Loznica (Gornje Nedeljice / Brezjak)", "note": "Near the Jadar River, close to the Drina River and Bosnian border." },
+      "status": "suspended",
+      "type": "Proposed underground mine + 250-hectare surface processing complex",
+      "production": {
+        "summary": "Not yet operational. Planned: ~55,000-58,000 t/year battery-grade lithium carbonate, ~160,000 t/year boric acid, ~255,000 t/year sodium sulfate, over a projected 40-year mine life. Reserves ~118-158 Mt ore @ ~1.8% Li2O — an estimated 17% of Europe's lithium reserves. Investment ~$2.4-3.7 billion.",
+        "confidence": "real"
+      },
+      "emissions": { "so2": { "value": "Not applicable (pre-operational)", "confidence": "n/a" }, "co2": { "value": "Not applicable (pre-operational)", "confidence": "n/a" } },
+      "waterTailings": {
+        "description": "Planned processing would consume ~1,000 t/day concentrated sulfuric acid diluted with 5,000-6,000 t/day of water drawn from the Drina River; treated (reverse-osmosis) wastewater would still return residual sulphate to the Jadar River. A since-retracted but widely-cited study found arsenic, boron and lithium concentrations in the Jadar River rose 3-17x downstream of exploration drilling. The Jadar River is flood-prone (flooded March 2025). Critics say the EIA did not address sludge disposal from lithium/boric-acid/sodium-sulfate production.",
+        "confidence": "real-disputed"
+      },
+      "seismicRisk": { "zone": "Western Serbia / Mačva-Loznica, near the Drina", "hazardLevel": "Moderate", "note": "Western Serbia sits in a moderate-to-locally-elevated seismic belt; flood risk is the better-documented immediate hazard for this specific site." },
+      "landslideSusceptibility": "Moderate-Elevated (western Serbia is a recognized national landslide hotspot)",
+      "nearbyPopulationEstimate": 21000,
+      "historicalIncidents": [
+        { "date": "2021-2022", "type": "Mass protests / social conflict", "description": "Road blockades in 50+ cities Nov 2021-Jan 2022, among the largest environmental protests in Serbian history; led to license revocation in Jan 2022.", "source": "Wikipedia — 2021-2022 Serbian environmental protests" },
+        { "date": "2024", "type": "Renewed protests", "description": "Following Constitutional Court reinstatement of licenses, renewed nationwide protests occurred.", "source": "Wikipedia — 2024 Serbian environmental protests" },
+        { "date": "2025-03", "type": "Flood", "description": "Jadar River flooding caused widespread damage, underscoring flood-related contamination risk for any future tailings/waste facility.", "source": "Regional news reporting" }
+      ],
+      "sdgConcerns": [1, 2, 6, 8, 10, 11, 12, 13, 15, 16, 17],
+      "sources": [
+        { "label": "Wikipedia — Jadar mine", "url": "https://en.wikipedia.org/wiki/Jadar_mine" },
+        { "label": "Balkan Green Energy News — Jadar timeline", "url": "https://balkangreenenergynews.com/jadar-project-timeline-a-full-overview-of-the-most-controversial-investment-in-serbias-recent-history/" },
+        { "label": "Rio Tinto — maiden Ore Reserve declaration", "url": "https://www.riotinto.com/news/releases/2020/Rio-Tinto-declares-maiden-Ore-Reserve-at-Jadar" },
+        { "label": "Business & Human Rights Resource Centre — EIA scope concerns", "url": "https://www.business-humanrights.org/en/latest-news/serbia-rio-tintos-jadar-project-concerns-of-environmental-impact-assessment-scope-and-content/" },
+        { "label": "NPR — Rio Tinto lithium Serbia", "url": "https://www.npr.org/2024/08/23/nx-s1-5081517/rio-tinto-lithium-serbia-europe-ev-vehicles-battery-supply-chain" }
+      ]
+    },
+    {
+      "id": "rudnik",
+      "name": "Rudnik Mine",
+      "shortName": "Rudnik (Pb-Zn-Ag-Cu)",
+      "compounds": ["Lead", "Zinc", "Silver", "Copper"],
+      "operator": "Mineco Group (UK-owned; 100% since 2012)",
+      "ownershipHistory": "State-run historically (mined since Roman times for silver); privatized 2004; 100% Mineco ownership by 2012.",
+      "location": { "lat": 44.1167, "lng": 20.4667, "region": "Moravica District", "municipality": "Gornji Milanovac", "note": "Slopes of Rudnik Mountain, ~100km south of Belgrade. Tailings dam located in the village of Majdan." },
+      "status": "active",
+      "type": "Underground (Pb/Zn) + open-pit (Cu)",
+      "operationalSince": 1952,
+      "production": { "summary": "Over 90 separate ore bodies within a 4.4 km² license; ~240,000-264,000 t ore/year; over 10 million tonnes processed since 1952.", "confidence": "real" },
+      "emissions": { "so2": { "value": "Not publicly disclosed — data gap", "confidence": "unavailable" }, "co2": { "value": "Not publicly disclosed — data gap", "confidence": "unavailable" } },
+      "waterTailings": { "description": "Tailings dam built 1953 in the village of Majdan stores flotation waste; resulting tailings lake is ~1,000m long, 300m wide, covering ~30 hectares.", "confidence": "real" },
+      "seismicRisk": { "zone": "Central Serbia, Vardar Zone mineralized belt", "hazardLevel": "Moderate", "note": "No site-specific hazard classification found; general central-Serbia moderate zone." },
+      "landslideSusceptibility": "Moderate",
+      "nearbyPopulationEstimate": 12000,
+      "historicalIncidents": [],
+      "dataOpacityNote": "Comparatively thin public documentation of environmental/safety data vs. the other five facilities — itself a notable transparency gap.",
+      "sdgConcerns": [6, 9, 12, 15, 16],
+      "sources": [
+        { "label": "Mineco Group — Rudnik", "url": "https://www.minecogroup.com/rudnik" },
+        { "label": "Mindat — Rudnik Mine", "url": "https://www.mindat.org/loc-62113.html" },
+        { "label": "Korhogo Minerals — Rudnik profile", "url": "https://korhogominerals.com/rudnik-mine-serbia-lead-zinc/" }
+      ]
+    }
+  ],
+  "sectorOverview": {
+    "activeCompaniesApprox": 2900,
+    "activeConcessionsApprox": 200,
+    "gdpExportShare": "Energy + mining exports: €5.6 billion in 2024 (19.1% of Serbia's total exports); mining & quarrying revenue projected €3B (2023) to ~€4.1B (2028)",
+    "employment": "86,500 workers (3.7% of total Serbian employment)",
+    "regulators": [
+      { "name": "Ministry of Mining and Energy of Serbia", "role": "Oversees mining, oil, gas, electricity, geology, sustainable energy development." },
+      { "name": "Geological Survey of Serbia (RGZ)", "role": "Regional geology, mineral resources, hydrogeology, geotechnics, geophysics; runs the GeoSrbija open-data platform." },
+      { "name": "Serbian Environmental Protection Agency (SEPA)", "role": "Environmental monitoring; specific open-data portal structure not independently verified in this research pass." },
+      { "name": "e-Rudnik", "role": "Digital mining cadastre launched 2021 for transparent concession bidding." }
+    ],
+    "eitiStatus": "No evidence found that Serbia is an EITI implementing or candidate country as of this research (flagged as a transparency gap, not a fully confirmed non-membership fact — verify at eiti.org/countries).",
+    "miningWasteCadastre": "Joint Ministry/EU Delegation project monitored 250 abandoned mining waste sites across Serbia.",
+    "confidence": "real"
+  }
+}

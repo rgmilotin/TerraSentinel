@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "title": "Serbia Seismic, Geological & Siting Dataset",
+    "note": "Compiled from public sources (Seismological Survey of Serbia, EMSC, USGS, ThinkHazard/World Bank-GFDRR, academic literature) as of July 2026. Precise site-level PGA values were not retrievable via open search in this pass and are represented here as qualitative/relative hazard levels, not survey-grade engineering figures.",
+    "lastUpdated": "2026-07-24"
+  },
+  "nationalOverview": {
+    "hazardClassification": "Medium (World Bank/GFDRR ThinkHazard) — low-to-moderate by European standards",
+    "annualEarthquakes": "50-200 events/year nationally; 5-20 felt (M3.0+); 0-2 potentially damaging (M5.0+)",
+    "seismicityType": "Largely intraplate, normal faulting more common than the thrust/strike-slip faulting typical of the External Dinarides to the west",
+    "strongestRecordedModern": "2010 Kraljevo earthquake, M5.5 — strongest recorded in Serbia's modern instrumental record"
+  },
+  "seismicZones": [
+    { "name": "Kopaonik Zone / Kopaonik Fault", "region": "Central Serbia", "relativeRisk": "Highest", "note": "Repeatedly identified in literature as Serbia's most seismically active region; also geologically mineralized (historic Pb-Zn-Ag) and sits within Kopaonik National Park." },
+    { "name": "Kraljevo-Čačak-Kruševac corridor / Kraljevo Fault", "region": "SW/Central Serbia", "relativeRisk": "Elevated", "note": "Site of the 2010 M5.5 Kraljevo earthquake — 2 killed, 100+ injured, ~6,000 structures damaged, damages exceeding €100 million." },
+    { "name": "Mionica-Valjevo Zone", "region": "Western-Central Serbia (Kolubara District)", "relativeRisk": "Elevated", "note": "Site of the 1998 M5.5 Mionica earthquake near Brežđe (1 death, 17 injured, ~60 schools damaged). Directly adjacent to the Kolubara coal basin." },
+    { "name": "Vardar Zone", "region": "Central/Southern Serbia (N-S suture zone)", "relativeRisk": "Moderate-Elevated", "note": "Major tectonic suture between the Serbo-Macedonian Massif and the Dinarides; hosts significant ore mineralization." },
+    { "name": "Timok Fault / Timok Magmatic Complex", "region": "Eastern Serbia (Bor District)", "relativeRisk": "Moderate", "note": "Underlies the Bor and Čukaru Peki copper-gold complex; recognized seismic zone but less historically active (in terms of major damaging events found) than the Kraljevo/Kopaonik corridor." },
+    { "name": "Vranje Zone", "region": "Southern Serbia", "relativeRisk": "Moderate-Elevated", "note": "1922 estimated M5.8 historical event (macroseismic estimate)." },
+    { "name": "Pannonian Basin", "region": "Northern Serbia (Vojvodina)", "relativeRisk": "Lower", "note": "Generally lower seismicity than the south/central zones, not zero." },
+    { "name": "Braničevo / Moesian Platform margin", "region": "NE Serbia (Kostolac area)", "relativeRisk": "Low-Moderate", "note": "No major historical damaging events found in this research pass for this specific area." }
+  ],
+  "historicalEarthquakes": [
+    { "date": "1893-04-08", "location": "Svilajnac", "magnitude": null, "note": "Historical event, magnitude/location reassessed in 2024 academic literature (MDPI)." },
+    { "date": "1922", "location": "Vranje area", "magnitude": 5.8, "note": "Historical/macroseismic estimate." },
+    { "date": "1963-07-26", "location": "Near Skopje (border region)", "magnitude": 6.0, "note": "Largest in/near the Serbia region since 1900; catastrophic in Skopje (North Macedonia)." },
+    { "date": "1980-05-17", "location": "Kopaonik", "magnitude": null, "note": "Affected ~5,100 people." },
+    { "date": "1983-09-10", "location": "Kopaonik", "magnitude": 5.1, "note": "Damaged ~1,200 buildings." },
+    { "date": "1998-09-29", "location": "Mionica (near Valjevo)", "magnitude": 5.5, "note": "Epicenter near Brežđe; max intensity VIII (Mercalli); 1 death, 17 injured; ~60 schools damaged; felt in Bulgaria, Bosnia, Croatia, Hungary, Greece." },
+    { "date": "2010-11-03", "location": "Kraljevo", "magnitude": 5.5, "note": "2 killed, 100+ injured, 5,967 structures damaged, 1,551 declared unsafe, 138 destroyed; damages >€100 million; 350+ aftershocks." }
+  ],
+  "hazardMapSource": {
+    "authority": "Seismological Survey of Serbia (Republički seizmološki zavod)",
+    "url": "https://www.seismo.gov.rs/Seizmicnost/Karte_hazarda_e.htm",
+    "method": "Kriging-interpolated isolines for 95, 475 and 975-year return periods, published as both Macroseismic Intensity (EMS-98) and Peak Ground Acceleration (PGA) maps, consistent with Eurocode 8 (SRPS EN 1998-1)."
+  },
+  "geologicalZones": [
+    { "name": "Pannonian Basin", "region": "North (Vojvodina)", "description": "Thick Neogene/Quaternary sedimentary cover (up to ~4,500m); major artesian/subartesian aquifer systems; flat, low relief-driven geohazard." },
+    { "name": "Carpatho-Balkanides (Dacia Mega Unit)", "region": "East Serbia", "description": "Includes Gornjak-Ravanica, Stara Planina, Kučaj zones and the Timok eruptive/magmatic area — the copper-gold belt around Bor/Majdanpek." },
+    { "name": "Vardar Zone", "region": "Central/Southern Serbia", "description": "Suture zone between Serbo-Macedonian Massif and Dinarides; subdivided into External (Srem, Jadar, Kopaonik blocks), Central and Internal subzones; hosts significant ore mineralization." },
+    { "name": "Dinarides", "region": "West Serbia", "description": "East Bosnian-Durmitor Unit, Ophiolite Belt, Drina-Ivanjica Unit; mountainous, locally karstic, western Serbia's landslide-prone terrain." },
+    { "name": "Moesian Platform", "region": "NE Serbia", "description": "Foredeep terrain near the Kostolac/Danube area." }
+  ],
+  "landslideRisk": {
+    "nationalEstimateRange": "~25-35% of national territory classified as landslide-susceptible (estimate varies by academic methodology)",
+    "hotspot": "Western Serbia is repeatedly identified as the national landslide hotspot in academic GIS/AHP/ML susceptibility studies.",
+    "majorTriggerEvent": {
+      "date": "2014-05",
+      "description": "May 2014 floods oversaturated soils and raised groundwater, triggering severe flooding and landslides especially in Mali Zvornik, Krupanj and Ljubovija (western Serbia, same general region as the Jadar lithium project). ~500km of roads destroyed/damaged, 30 bridges lost, 200 buildings destroyed, ~700 damaged, ~10,000 acres of farmland flooded."
+    },
+    "miningInducedExamples": [
+      "Kolubara Field B overburden collapse, May 2013 (Junkovac, 7 houses destroyed)",
+      "Kolubara Field E landslide, January 2023 (equipment trapped)"
+    ],
+    "inventorySource": "Serbian Ministry of Mining and Energy landslide inventory ('Beyond Landslide Awareness' project)"
+  },
+  "hydrogeology": {
+    "vojvodinaPannonian": "Major subartesian/artesian aquifers in thick Quaternary/Neogene sediments; documented over-abstraction relative to recharge in places.",
+    "macvaJadarArea": "Underlain by what the Serbian Academy of Sciences and Arts has described as potentially the largest drinking-water aquifer system in Serbia — a central concern in the Jadar lithium project debate."
+  },
+  "protectedAreas": {
+    "nationalParksCount": 5,
+    "nationalParks": [
+      { "name": "Đerdap National Park", "areaKm2": 1068, "region": "East Serbia, Danube gorge/Iron Gates", "note": "Largest national park; near the Timok/Bor mineralized belt." },
+      { "name": "Tara National Park", "areaKm2": 240, "region": "West Serbia", "note": "Pristine forest, endemic Serbian spruce; near the western-Serbia mineralized/landslide-prone corridor." },
+      { "name": "Kopaonik National Park", "areaKm2": null, "region": "Central Serbia", "note": "Most seismically active zone in Serbia; also geologically mineralized — an illustrative case of overlapping seismic, ecological and mineral factors." },
+      { "name": "Fruška Gora National Park", "areaKm2": 348, "region": "Vojvodina", "note": "Smallest national park; biodiversity and monasteries." },
+      { "name": "Šar Mountain National Park", "areaKm2": null, "region": "Southern Serbia", "note": "" }
+    ],
+    "otherProtectedAreas": "350+ protected areas total including 60+ nature reserves and 250+ natural monuments (e.g. Uvac Special Nature Reserve, Deliblato Sands, Obedska Bara wetland)."
+  },
+  "prospectiveNewSiteZones": [
+    {
+      "id": "timok-gold",
+      "name": "Timok Gold Project (Potaj Čuka Tisnica, Bigar Istok, Umka)",
+      "compound": "Gold",
+      "company": "Dundee Precious Metals",
+      "region": "Timok Magmatic Complex, eastern Serbia",
+      "status": "Pre-feasibility complete (2021); ESIA/permitting phase",
+      "details": "8-year heap-leach open pit, ~6,925 t/day, targeting ~80,000 oz Au/year; probable reserves ~19.2 Mt @ 1.07 g/t Au (~662,000 oz).",
+      "seismicHazard": "Moderate (Timok Fault zone)",
+      "landslideSusceptibility": "Moderate",
+      "distanceToProtectedAreaKm": 25,
+      "distanceToMajorAquiferKm": 30,
+      "existingInfrastructureNearby": true,
+      "suitabilityNotes": "Benefits from proximity to existing Bor-area mining infrastructure (roads, grid, processing know-how), reducing greenfield disturbance, but still requires careful heap-leach cyanide management and tailings siting."
+    },
+    {
+      "id": "rudnik-expansion",
+      "name": "Rudnik Expansion Zones (4th Pb-Zn mine)",
+      "compound": "Lead, Zinc",
+      "company": "Mineco Group",
+      "region": "Central Serbia, near Gornji Milanovac",
+      "status": "Exploration/expansion planning",
+      "details": "Mineco has pursued opening a fourth lead-zinc mine as part of continued exploration around the existing Rudnik complex.",
+      "seismicHazard": "Moderate (Vardar Zone belt)",
+      "landslideSusceptibility": "Moderate",
+      "distanceToProtectedAreaKm": 40,
+      "distanceToMajorAquiferKm": 20,
+      "existingInfrastructureNearby": true,
+      "suitabilityNotes": "Brownfield-adjacent expansion — lower incremental footprint than a fully greenfield site, but thin public environmental documentation is itself a transparency risk."
+    },
+    {
+      "id": "hypothetical-lithium-north",
+      "name": "Hypothetical Northern Exploration Block (illustrative)",
+      "compound": "Lithium (illustrative/exploratory concept)",
+      "company": "N/A — illustrative scenario for the site-suitability tool, not a real licensed project",
+      "region": "Northern Serbia (Pannonian Basin margin)",
+      "status": "Illustrative only",
+      "details": "Included as a contrasting low-seismic-hazard, flat-terrain, aquifer-sensitive scenario to demonstrate the site-suitability scoring tool across different geological settings.",
+      "seismicHazard": "Low",
+      "landslideSusceptibility": "Low",
+      "distanceToProtectedAreaKm": 15,
+      "distanceToMajorAquiferKm": 5,
+      "existingInfrastructureNearby": false,
+      "suitabilityNotes": "Low seismic/landslide risk is favorable, but close proximity to major Pannonian aquifers would require very strong groundwater-protection engineering — illustrates that no single factor determines suitability alone."
+    }
+  ],
+  "sitingCriteria": [
+    { "factor": "Distance from active seismic fault lines", "rationale": "Larger buffer from mapped faults/high-PGA zones reduces risk of tailings-dam failure, ground rupture and infrastructure damage." },
+    { "factor": "Low landslide susceptibility terrain", "rationale": "Avoid steep slopes, saturated/unstable soils and historical landslide-inventory hits; waste-rock dump siting is a major secondary geotechnical risk even on naturally low-susceptibility ground." },
+    { "factor": "Groundwater protection", "rationale": "Site away from major aquifer recharge zones and high-value drinking-water sources; greater distance from aquifers generally correlates with better site potential." },
+    { "factor": "Distance from populated areas", "rationale": "Reduces exposure to noise, dust, blast vibration, subsidence and resettlement/displacement pressure." },
+    { "factor": "Distance from protected natural areas / national parks", "rationale": "Avoids habitat fragmentation and legal/regulatory conflict." },
+    { "factor": "Use of existing infrastructure", "rationale": "Roads, rail, power and processing capacity nearby reduce new land disturbance and cumulative footprint versus a fully greenfield corridor." },
+    { "factor": "Surface-water / flood-plain avoidance", "rationale": "Siting waste and tailings storage outside flood-prone river valleys reduces contamination risk (a specific criticism of the Jadar project's proposed waste-storage location)." }
+  ],
+  "openDataSources": [
+    { "name": "Seismological Survey of Serbia (RSZ)", "url": "https://www.seismo.gov.rs/" },
+    { "name": "RGZ — GeoSrbija National Spatial Data Infrastructure", "url": "https://www.rgz.gov.rs/geo-srbija" },
+    { "name": "EMSC — European-Mediterranean Seismological Centre", "url": "https://www.emsc-csem.org/" },
+    { "name": "USGS ANSS ComCat Earthquake Search", "url": "https://earthquake.usgs.gov/earthquakes/search/" },
+    { "name": "EFEHR — European Facilities for Earthquake Hazard and Risk", "url": "https://maps.eu-risk.eucentre.it/" },
+    { "name": "ThinkHazard! (World Bank/GFDRR) — Serbia", "url": "https://thinkhazard.org/en/report/2648-serbia" },
+    { "name": "ESDAC — European Soil Data Centre (Serbia soil map)", "url": "https://esdac.jrc.ec.europa.eu/content/soil-map-serbia" }
+  ]
+}
